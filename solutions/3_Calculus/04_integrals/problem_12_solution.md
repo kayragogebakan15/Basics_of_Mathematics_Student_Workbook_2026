@@ -60,4 +60,4 @@ $$
 Splitting the first integral gives $-2+2=0$. For the absolute value, both halves contribute $2$, so the total is $4$.
 
 ## 5. Final Answer
-$$\boxed{\int_{-2}^{2}x\,dx=0,\quad\int_{-2}^{2}|x|\,dx=4.}$$
+$$\int_{-2}^{2}x\,dx=0,\quad\int_{-2}^{2}|x|\,dx=4.$$
