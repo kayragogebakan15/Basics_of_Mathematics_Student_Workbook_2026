@@ -43,4 +43,4 @@ The join is continuous because the rising piece tends to $1+1=2$ and the right-h
 The first region is a triangle with base $2$ and height $2$, area $2$. The second is a $2\times2$ rectangle, area $4$. Total $6$.
 
 ## 5. Final Answer
-$$\boxed{\int_{-1}^3f(x)dx=6.}$$
+$$\int_{-1}^3f(x)dx=6.$$
