@@ -39,20 +39,30 @@ Left branch, $x<2$: negative and decreasing, tending to $-\infty$ as $x\to2^-$.
                         x=2
 ~~~
 
-Right branch, $x>2$: positive and decreasing, tending to $+\infty$ as $x\to2^+$ and to $0$ **from above** as $x\to+\infty$.
+Right branch, $x>2$: positive and decreasing, tending to $+\infty$ as $x\to2^+$ and approaching $0$ **from above** as $x\to+\infty$. In the coordinate plot below, the bottom row represents the $x$-axis $y=0$, the left colon marks the asymptote $x=2$, and the two O symbols represent the sample points $(2.5,2)$ and $(3,1)$. The horizontal window is $2<x\le7$ and the vertical window is $0\le y\le6$; points with $y>6$ continue upward off the top next to the asymptote. The curve is sampled from the actual formula $f(x)=1/(x-2)$.
 
 ~~~text
- y
- ^   :*
- |   : *
- |   :  *
- |   :    *           (2.5, 2)
- |   :        *       (3, 1)
- |   :           *___
- |   :               \________  -> y=0 from above
- |   :
- +---:--------------------------------> x   (y=0)
-     x=2
+: *
+: *
+: *
+: *
+: **
+:  *
+:  *
+:  *
+:  **
+:   *
+:   **
+:    **
+:     O*
+:      **
+:       ***
+:         **O**
+:             ***********
+:                       *************************************
++------------------------------------------------------------
+  x=2                                        x increases to the right
+  y=0 is the bottom horizontal line; all plotted curve points are above it.
 ~~~
 
 For the right branch the sign is decisive:
