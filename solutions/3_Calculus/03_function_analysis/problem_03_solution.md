@@ -33,21 +33,72 @@ $$
 
 Therefore **both branches decrease as $x$ increases**, separately on $(-\infty,2)$ and $(2,\infty)$. On the left, the graph approaches $y=1$ from below at $-\infty$, passes through $(-1,0)$ and $(0,-1/2)$, then falls to $-\infty$ near $2$. On the right, it descends from $+\infty$ near $2$ toward $y=1$ from above.
 
-Schematic sketches (not to scale; vertical dotted guides represent $x=2$):
+**Qualitative graphs reconstructed from the exact formula** $f(x)=1+3/(x-2)$. These are sampled coordinate plots, not freehand strokes; O marks a verified point.
+
+**Left branch ($x<2$).** It lies strictly below the horizontal asymptote $y=1$. The top horizontal line in this plot is $y=1$; the colon on the far right marks $x=2$. The plotted points include $(-1,0)$ and $(0,-1/2)$. The branch decreases and falls to $-\infty$ beside $x=2$.
 
 ~~~text
-Left branch: x<2              Right branch: x>2
-   y                              y
-   ^  y=1                         ^ :\
- 1 +.........                  1 +.:.\........ y=1
-   |  \                           | :  \____
- 0 +---\------:---> x           0 +.:----------> x
-   |    \     :                   | :
-   |     \    :                   | :
-   |       \  :                   | :
-   |        \ :                   | :
-             x=2                    x=2
+--------------------------------------------------------------
+**************************                                   :
+                         *************O*                     :
+                                       *******               :
+                                             *O***           :
+                                                 ***         :
+                                                   ***       :
+                                                     **      :
+                                                      **     :
+                                                       *     :
+                                                       **    :
+                                                        *    :
+                                                        **   :
+                                                         *   :
+                                                         *   :
+                                                         *   :
+                                                          *  :
+                                                          *  :
+                                                          *  :
+                                                          *  :
 ~~~
+
+**Right branch ($x>2$).** The bottom horizontal line is $y=1$, **not the x-axis**; the left colon denotes the vertical asymptote $x=2$. The right-branch graph is plotted in the window $2<x\le10$, $1\le y\le9$. The O mark is the point $(3,4)$; values above $9$ continue upward beside $x=2$.
+
+~~~text
+:  *
+:  *
+:  *
+:  *
+:   *
+:   *
+:   *
+:   **
+:    *
+:    **
+:     *
+:     **
+:      *O
+:       ***
+:         ***
+:           *****
+:               *******
+:                     ***************
+:                                   **************************
+--------------------------------------------------------------
+~~~
+
+The entire plotted right branch is **strictly above** $y=1$. This placement is forced by the exact inequality
+
+$$
+x>2\quad\Longrightarrow\quad f(x)-1=\frac3{x-2}>0.
+$$
+
+Moreover, $f(3)=1+3/(3-2)=4$, and
+
+$$
+\lim_{x\to2^+}f(x)=+\infty,\qquad
+\lim_{x\to+\infty}f(x)=1^+.
+$$
+
+The derivative $f'(x)=-3/(x-2)^2<0$ also proves that this branch descends from $+\infty$ and approaches $y=1$ from above without reaching or crossing it.
 
 ## 4. Verification and Consistency Checks
 At $x=-1$, $(-1+1)/(-1-2)=0$. At $x=0$, $f(0)=-1/2$, as above. Test slope signs: $f'(0)=-3/4<0$ and $f'(3)=-3<0$. These confirm the same decreasing direction on both sides; the branches are never connected across the excluded value $x=2$. At $x=1$, $f(1)=-2$, whereas at $x=3$, $f(3)=4$, matching the sides of the asymptotes.
