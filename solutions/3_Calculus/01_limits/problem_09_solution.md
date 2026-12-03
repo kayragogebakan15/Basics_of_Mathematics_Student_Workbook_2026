@@ -21,24 +21,56 @@ $$
 
 The left-hand and right-hand behaviors disagree. Thus no two-sided limit exists, even as a common infinite limit. Both sides become unbounded near $2$, so $x=2$ is a vertical asymptote.
 
-Qualitative sketches of the two branches (not to scale). The dotted vertical line represents the asymptote $x=2$. Each branch slopes **downward as $x$ increases**.
+Qualitative sketches of the two branches (not to scale). The colon marks the vertical asymptote $x=2$. In each plot, the horizontal axis is the line $y=0$; **the right-hand branch stays entirely above this axis**.
+
+Left branch, $x<2$: negative and decreasing, tending to $-\infty$ as $x\to2^-$.
 
 ~~~text
-Left branch (x < 2)              Right branch (x > 2)
-
-       y                                 y
-       ^                                 ^
-       |          : x=2                  | :\
--------+----------:----> x               | : \
-       |  ____    :                  ----+-:--\--------> x
-       |      \   :                       :    \
-       |       \  :                       :      \____
-       |        \ :                       :
-       |         \:                       :
-                x=2                      x=2
-
-Both branches slope downward when read from left to right.
+       y
+       ^
+-------+-----------------:----> x   (y=0)
+       |    ____         :
+       |        \        :
+       |          \      :
+       |            \    :
+       |              \  :
+       |               \ :
+       |                \:
+                        x=2
 ~~~
+
+Right branch, $x>2$: positive and decreasing, tending to $+\infty$ as $x\to2^+$ and to $0$ **from above** as $x\to+\infty$.
+
+~~~text
+ y
+ ^   :*
+ |   : *
+ |   :  *
+ |   :    *           (2.5, 2)
+ |   :        *       (3, 1)
+ |   :           *___
+ |   :               \________  -> y=0 from above
+ |   :
+ +---:--------------------------------> x   (y=0)
+     x=2
+~~~
+
+For the right branch the sign is decisive:
+
+$$
+x>2\quad\Longrightarrow\quad x-2>0
+\quad\Longrightarrow\quad f(x)=\frac1{x-2}>0.
+$$
+
+Therefore the right branch **cannot intersect or cross the $x$-axis**. More precisely,
+
+$$
+f(2.5)=\frac1{0.5}=2,\qquad
+f(3)=\frac1{1}=1,\qquad
+\lim_{x\to+\infty}f(x)=0^+.
+$$
+
+The points $(2.5,2)$ and $(3,1)$ fix the branch's location and descending direction, while the limiting statements fix both ends of its shape.
 
 To make the direction of each branch unambiguous, compare representative values in order of increasing $x$:
 
