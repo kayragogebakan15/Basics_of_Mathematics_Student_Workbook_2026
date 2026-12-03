@@ -7,7 +7,30 @@ Analyze $f(x)=|x^2-4|$. Begin with the parabola $y=x^2-4$, explain the reflectio
 For any real number $u$, $|u|=u$ if $u\ge0$ and $|u|=-u$ if $u<0$. The absolute value retains the part of the graph above the $x$-axis and reflects the negative part across that axis. At a zero where the original curve crosses the axis with nonzero slope, this folding creates a corner whose left and right derivatives disagree.
 
 ## 3. Detailed Step-by-Step Solution
-Start with $q(x)=x^2-4$, an upward-opening parabola with vertex $(0,-4)$ and zeros at $x=-2$ and $x=2$. Its negative part is the interval $(-2,2)$. Applying absolute value reflects precisely this central portion upward:
+Start with $q(x)=x^2-4$, an upward-opening parabola with vertex $(0,-4)$ and zeros at $x=-2$ and $x=2$. Its negative part is the interval $(-2,2)$. **First sketch — the original parabola** $q(x)=x^2-4$, before taking the absolute value. Its vertex is $(0,-4)$, and it crosses the x-axis at $(-2,0)$ and $(2,0)$. The entire middle arc for $-2<x<2$ lies below the x-axis. Here O marks the two roots and the vertex; the horizontal dashed line is $y=0$. The sketch is qualitative and not to scale.
+
+~~~text
+                        y
+                        ^
+              \         |         /
+               \        |        /
+                \       |       /
+                 \      |      /
+                  \     |     /
+  x-axis ---------O-----+-----O--------> x  (y=0)
+               (-2,0)   |   (2,0)
+                    \   |   /
+                     \  |  /
+                      \ | /
+                       \|/
+                        O  (0,-4)
+~~~
+
+The geometry can also be verified directly: for $-2<x<2$, $x^2<4$, and therefore $q(x)=x^2-4<0$. For $x<-2$ or $x>2$, $x^2>4$ and $q(x)>0$. Thus only the negative middle arc gets reflected when applying the absolute value.
+
+**Second sketch — the transformed function** $f(x)=|x^2-4|$ appears below; it retains the outer upward arms and reflects the central arc across the x-axis.
+
+Applying absolute value reflects precisely this central portion upward:
 
 $$
 f(x)=|x^2-4|=
